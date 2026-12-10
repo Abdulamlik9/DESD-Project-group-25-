@@ -65,4 +65,4 @@ Claude (Anthropic) was used as follows:
 
 - **Code (Ibrahim):** drafting the Python job workers and helper scripts in `camunda-workers/` (`workers.py`, `main.py`, `customer_sim.py`, `env.sh`) to match the job types in the group's payment BPMN, and the README in that folder. The code was reviewed, adapted, tested against the cluster and is understood by the group.
 - **Support:** explaining the Camunda tutorial steps and BPMN concepts, troubleshooting worker and cluster errors, and reviewing the group's diagrams against the case study.
-- **This README:** first draft written with Claude, then checked and edited by the group.
+- **This README:** first draft written with Claude, then checked and editd by Abokor
